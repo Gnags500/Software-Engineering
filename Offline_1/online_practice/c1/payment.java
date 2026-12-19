@@ -1,0 +1,6 @@
+
+ interface payment {
+void 
+
+    
+}
